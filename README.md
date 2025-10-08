@@ -1,6 +1,6 @@
 # jpa01-ArmanSajjadian
 
-Deployed at: http://jpa01-armansajjadian.dokku-07.cs.ucsb.edu
+Deployed at: https://jpa01-armansajjadian.dokku-07.cs.ucsb.edu
 
 # About this repo
 
